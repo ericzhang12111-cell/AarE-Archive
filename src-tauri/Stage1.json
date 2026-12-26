@@ -1,0 +1,61 @@
+{
+  "productName": "AarE Archive",
+  "version": "0.1.0-alpha.1",
+  "identifier": "com.rhine.desktop.stage1",
+  "build": {
+    "features": [
+      "stage1"
+    ],
+    "beforeBuildCommand": "npm run build -- --mode stage1"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "AarE Archive",
+        "width": 1280,
+        "height": 820,
+        "minWidth": 1024,
+        "minHeight": 680,
+        "dragDropEnabled": true,
+        "visible": false,
+        "backgroundColor": "#141516"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' asset: http://asset.localhost blob: data: rhine-media: http://rhine-media.localhost https://rhine-media.localhost; media-src 'self' asset: http://asset.localhost blob: rhine-media: http://rhine-media.localhost https://rhine-media.localhost; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost asset: http://asset.localhost blob: data: rhine-media: http://rhine-media.localhost https://rhine-media.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "resources": {
+      "../THIRD_PARTY_NOTICES.txt": "THIRD_PARTY_NOTICES.txt"
+    },
+    "targets": [
+      "nsis",
+      "msi"
+    ],
+    "icon": [
+      "icons/icon.ico",
+      "icons/icon.png"
+    ],
+    "publisher": "AarE Archive",
+    "category": "Entertainment",
+    "shortDescription": "AarE Archive — Local Lossless Audio, Photo & Video Archive Terminal",
+    "longDescription": "Swiss industrial archival workstation for lossless FLAC/CUE audio, high-resolution photo darkroom grading, and frame-accurate video inspection.",
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": [
+          "SimpChinese",
+          "English"
+        ],
+        "displayLanguageSelector": true
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="/src-tauri/icons/mark.svg">
+  <title>AarE Archive</title>
+  <style>html,body{margin:0;background:#141516;color:#f2f0ea;}</style>
+  <script>
+    try {
+      var raw = localStorage.getItem('rhine.stage1.style.v1');
+      if (raw) {
+        var cfg = JSON.parse(raw);
+        if (cfg && cfg.theme === 'light') {
+          document.documentElement.style.background = '#eeede7';
+          document.documentElement.style.color = '#252821';
+        }
+      }
+    } catch (_) {}
+  </script>
+</head>
+<body style="margin:0"><div id="app"></div><script type="module" src="/src/main.ts"></script></body>
+</html>

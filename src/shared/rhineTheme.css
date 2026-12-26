@@ -1,0 +1,121 @@
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('./assets/GeistMono-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('./assets/GeistMono-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('./assets/GeistMono-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('./assets/GeistMono-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('./assets/GeistMono-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root,
+.rhine-theme {
+  --rh-bg: #eeede7;
+  --rh-fg: #252821;
+  --rh-fg-soft: #4d4f49;
+  --rh-muted: #63665d;
+  --rh-mark: #8d9185;
+  --rh-line-dim: #8a8a84;
+  --rh-line-faint: #cacac3;
+  --rh-hair: #d2d1cb;
+  --rh-panel: #f4f3ee;
+  --rh-panel-hi: #faf9f4;
+  --rh-case: #e4e2da;
+  --rh-well: #e3e2db;
+  --rh-accent: #ff7a01;
+  --rh-on-accent: #0b0b0b;
+  --rh-grain: url('./assets/grain-light.png');
+  --rh-font: 'Geist Mono', 'Microsoft YaHei UI', ui-monospace, Consolas, monospace;
+
+  color-scheme: light;
+}
+
+.rhine-theme.is-dark {
+  --rh-bg: #0b0b0b;
+  --rh-fg: #f2f0ea;
+  --rh-fg-soft: #bbb9b4;
+  --rh-muted: #8c8b88;
+  --rh-mark: #8a8984;
+  --rh-line-dim: #73726f;
+  --rh-line-faint: #393938;
+  --rh-hair: #30302f;
+  --rh-panel: #111110;
+  --rh-panel-hi: #181817;
+  --rh-case: #1b1b1a;
+  --rh-well: #121212;
+  --rh-grain: url('./assets/grain-dark.png');
+
+  color-scheme: dark;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--rh-bg);
+  color: var(--rh-fg);
+  font-family: var(--rh-font);
+}
+
+.rhine-theme,
+.rhine-theme * {
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+.rhine-theme *::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.rhine-theme *::-webkit-scrollbar-track {
+  background: var(--rh-bg);
+}
+
+.rhine-theme *::-webkit-scrollbar-thumb {
+  background: var(--rh-hair);
+}
+
+.rhine-theme *::-webkit-scrollbar-thumb:hover {
+  background: var(--rh-line-dim);
+}
+
+.rhine-grain-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9000;
+  background-image: var(--rh-grain);
+  background-repeat: repeat;
+  background-size: 180px 180px;
+  opacity: 0.55;
+}

@@ -1,0 +1,4 @@
+[
+  {"itemId":"disc1-01","assetPath":"sample.flac","startTicks":0,"endTicks":10001,"timebaseDen":75},
+  {"itemId":"disc1-02","assetPath":"sample.flac","startTicks":10001,"endTicks":null,"timebaseDen":75}
+]

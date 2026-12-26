@@ -1,0 +1,31 @@
+{
+  "name": "rhine-desktop",
+  "private": true,
+  "version": "0.1.0-alpha.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "stage1": "tauri dev --config src-tauri/Stage1.json",
+    "build:stage1": "tauri build --debug --no-bundle --config src-tauri/Stage1.json",
+    "bundle:stage1": "tauri build --config src-tauri/Stage1.json",
+    "test:stage1": "node --experimental-strip-types --test tests/*.test.ts src/lib/*/*.test.ts",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "build": "npm run check && vite build",
+    "tauri": "tauri",
+    "test": "npm run test:stage1"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.8.0",
+    "svelte": "^5.39.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^6.2.1",
+    "@tauri-apps/cli": "^2.8.0",
+    "@types/node": "^24.0.0",
+    "@types/three": "^0.187.0",
+    "svelte-check": "^4.3.0",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.7"
+  }
+}

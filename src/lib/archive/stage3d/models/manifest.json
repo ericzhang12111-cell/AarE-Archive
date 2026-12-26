@@ -1,0 +1,87 @@
+{
+  "archive": {
+    "file": "archive.glb",
+    "triangles": 8598,
+    "submeshes": 27,
+    "size": {
+      "w": 4.0,
+      "h": 3.3,
+      "d": 0.46
+    },
+    "cover": {
+      "x0": -1.8,
+      "y0": 0.36,
+      "x1": 0.98,
+      "y1": 3.14,
+      "z": 0.154
+    }
+  },
+  "blackout": {
+    "file": "blackout.glb",
+    "triangles": 8469,
+    "submeshes": 29,
+    "size": {
+      "w": 4.0,
+      "h": 3.3,
+      "d": 0.46
+    },
+    "cover": {
+      "x0": -1.8,
+      "y0": 0.36,
+      "x1": 0.98,
+      "y1": 3.14,
+      "z": 0.154
+    }
+  },
+  "frost": {
+    "file": "frost.glb",
+    "triangles": 8598,
+    "submeshes": 27,
+    "size": {
+      "w": 4.0,
+      "h": 3.3,
+      "d": 0.46
+    },
+    "cover": {
+      "x0": -1.8,
+      "y0": 0.36,
+      "x1": 0.98,
+      "y1": 3.14,
+      "z": 0.154
+    }
+  },
+  "marble": {
+    "file": "marble.glb",
+    "triangles": 8598,
+    "submeshes": 27,
+    "size": {
+      "w": 4.0,
+      "h": 3.3,
+      "d": 0.46
+    },
+    "cover": {
+      "x0": -1.8,
+      "y0": 0.36,
+      "x1": 0.98,
+      "y1": 3.14,
+      "z": 0.154
+    }
+  },
+  "rhine": {
+    "file": "rhine.glb",
+    "triangles": 273,
+    "submeshes": 9,
+    "size": {
+      "w": 4.5,
+      "h": 3.5,
+      "d": 0.23
+    },
+    "cover": {
+      "x0": -0.66,
+      "y0": 0.42,
+      "x1": 1.99,
+      "y1": 3.07,
+      "z": 0.11900000000000001
+    }
+  }
+}
